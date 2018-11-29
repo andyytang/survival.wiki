@@ -1,3 +1,1 @@
-# Home
-
-![game image](https://raw.githubusercontent.com/andyytang/survival/master/concept-art/mouseover.PNG)
+![game image](https://raw.githubusercontent.com/andyytang/survival/master/assets/wikicover.PNG)
